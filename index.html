@@ -51,8 +51,8 @@ details[open] .jb-plus{transform:rotate(45deg)}
 .jb-plus{transition:transform .2s}
 </style>
 <style id="jb-motion">
-header{position:sticky;top:0;z-index:50;max-width:none !important;background:rgba(255,246,232,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:padding .3s,box-shadow .3s}
-header.jb-scrolled{flex-direction:row !important;padding:10px 24px !important;box-shadow:0 8px 24px rgba(27,27,27,.12);border-bottom:1px solid #E6D8C3}
+header{position:sticky;top:0;z-index:50;max-width:none !important;background:rgba(255,246,232,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:box-shadow .3s}
+header.jb-scrolled{box-shadow:0 8px 24px rgba(27,27,27,.12),inset 0 -1px 0 #E6D8C3}
 nav a{position:relative;transition:color .2s}
 nav a:not([href^="tel"])::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:#D7263D;border-radius:2px;transform:scaleX(0);transition:transform .25s}
 nav a:not([href^="tel"]):hover::after{transform:scaleX(1)}
@@ -92,7 +92,7 @@ details[open]{border-color:#D7263D !important}
 .jb-reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .jb-reveal.jb-in{opacity:1;transform:none}
 .jb-callbar{display:none}
-@media (max-width:720px){.jb-callbar{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#D7263D;color:#FFF6E8 !important;text-align:center;font-weight:800;font-size:16px;padding:16px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}footer{padding-bottom:96px !important}header.jb-scrolled nav a:not([href^="tel"]){display:none}}
+@media (max-width:720px){header{position:relative !important}.jb-callbar{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#D7263D;color:#FFF6E8 !important;text-align:center;font-weight:800;font-size:16px;padding:16px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}footer{padding-bottom:96px !important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}.jb-line{opacity:1;transform:none}.jb-reveal{opacity:1;transform:none}}
 </style>
 <style id="jb-bright">
